@@ -52,7 +52,7 @@ jobs:
         with:
           repository: RageAgainstThePixel/com.utilities.async
           # TODO: drop this pin for the released version once com.utilities.async v3.1.1 ships its test race fix
-          ref: ec3437fa2d33eef1255d1b75655f729936e373ec # dev/v3.1.1
+          ref: 30ee24a6a5055e4ebb16d7a54139de1f5d359a75 # dev/v3.1.1
           path: com.utilities.async
       - name: Wait for Free Disk Space
         wait: free-disk-space
